@@ -1,0 +1,10 @@
+
+# Dolt database files (added by bd init)
+.dolt/
+*.db
+tt
+examples/
+.env
+
+text-transform
+/out
