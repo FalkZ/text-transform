@@ -14,6 +14,7 @@ The format is detected from the file extension. Input goes through markdown as a
 text-transform article.html article.epub
 text-transform document.pdf notes.md
 text-transform page.html page.txt
+text-transform https://mitchellh.com/writing/as-code as-code.md
 ```
 
 ## Install
